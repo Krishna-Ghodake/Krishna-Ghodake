@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- HERO BANNER (Bright Prism Dusk Glass Glow) -->
-<img src="./assets/hero-dusk.svg" width="100%" alt="Krishna Ghodake — Full-Stack & Applied AI" />
+<img src="./assets/hero-dusk.svg" width="100%" alt="Krishna Ghodake — Full-Stack Developer &amp; Software Engineer" />
 
 <br /><br />
 
 <!-- ANIMATED TYPING INTRO -->
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3200&pause=1200&color=7DD3FC&center=true&vCenter=true&width=720&lines=Building+bright%2C+scalable+web+%26+mobile+products.;Full-Stack+Engineering+%C2%B7+Applied+AI+%C2%B7+Python+ML.;Freelance+at+Znole+%C2%B7+Always+creating+something+new." alt="Animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3200&pause=1200&color=7DD3FC&center=true&vCenter=true&width=720&lines=Building+bright%2C+scalable+web+%26+mobile+products.;Full-Stack+Developer+%C2%B7+Software+Engineer.;Freelance+at+Znole+%C2%B7+Always+shipping+something+new." alt="Animated tagline" />
 
 <br /><br />
 
@@ -40,7 +40,7 @@
 
 <br />
 
-<!-- 1. VISUAL ACTIVITY & STATS FIRST -->
+<!-- 1. ACTIVITY & MOMENTUM (Snake, Prism Orbit & Streak) -->
 <div align="center">
 
 ### Activity &amp; Momentum
@@ -55,19 +55,11 @@
 
 <br /><br />
 
+<img src="./assets/prism-orbit.svg" width="100%" alt="Prism Orbit — Animated Constellation &amp; Signal Telemetry" />
+
+<br /><br />
+
 <img src="https://streak-stats.demolab.com?user=Krishna-Ghodake&hide_border=true&border_radius=16&background=161726&stroke=343658&ring=7DD3FC&fire=FFAA8A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D8B4FE&sideLabels=DDE2EE&dates=9FA6BE" width="68%" alt="GitHub Streak" />
-
-<br /><br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Krishna-Ghodake&theme=tokyonight&hide_border=true" width="48%" alt="Profile Summary" />
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Krishna-Ghodake&theme=tokyonight&utcOffset=5.5&hide_border=true" width="48%" alt="Productive Time IST" />
-
-<br /><br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Krishna-Ghodake&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Krishna-Ghodake&theme=tokyonight&hide_border=true" width="48%" alt="Repos per Language" />
 
 </div>
 
@@ -86,7 +78,7 @@
 
 <br />
 
-<img src="./assets/about-dusk.svg" width="100%" alt="Krishna Ghodake — Engineering Dossier, Journey & Snapshot" />
+<img src="./assets/about-dusk.svg" width="100%" alt="Krishna Ghodake — Engineering Dossier, Journey &amp; Snapshot" />
 
 </div>
 
@@ -150,7 +142,7 @@
 
 <br />
 
-<!-- 4. COMPACT SELECTED WORK STRIP (Informative Two-Tone Pills, No Bulky Cards) -->
+<!-- 4. COMPACT SELECTED WORK STRIP -->
 <div align="center">
 
 ### Selected Work
@@ -177,6 +169,10 @@
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://krishna-g-portfolio.vercel.app/jewellery-management-system-paper.pdf"><sub>Read ICAC–2024 Paper PDF ↗</sub></a>
 
+<br /><br />
+
+<img src="./assets/dusk-arcade.svg" width="100%" alt="Animated Prism Breakout" />
+
 </div>
 
 <br /><br />
@@ -187,53 +183,55 @@
 
 <br />
 
-<!-- 5. VISIBLE ANIMATED ARCADE & INTERACTIVE GAMES -->
+<!-- 5. RESEARCH, HARDWARE & VERIFIED CERTIFICATIONS -->
 <div align="center">
 
-### Interactive Arcade &amp; Guestbook
+### Research &amp; Certifications
 
 <br />
 
-<img src="./assets/dusk-arcade.svg" width="100%" alt="Animated Prism Arcade" />
+<img src="./assets/research-dusk.svg" width="100%" alt="Research &amp; Hardware Lab — ICAC-2024, Cybersisterhood, AVR x IoT" />
 
 <br /><br />
 
-<a href="https://github.com/Krishna-Ghodake/Krishna-Ghodake/issues/new?title=RPS%7CROCK&body=Click+Submit+to+play+ROCK!"><img src="https://img.shields.io/badge/Play_Rock_%F0%9F%AA%A8-FFAA8A?style=for-the-badge" alt="Play Rock" /></a>
+<a href="https://www.credly.com/badges/662b3717-35bd-4793-a3e9-458568c7f311/linked_in_profile"><img src="https://img.shields.io/badge/IBM-Python%20for%20Data%20Science-7DD3FC?style=for-the-badge&labelColor=161726" alt="IBM Python for Data Science" /></a>
 &nbsp;&nbsp;
-<a href="https://github.com/Krishna-Ghodake/Krishna-Ghodake/issues/new?title=RPS%7CPAPER&body=Click+Submit+to+play+PAPER!"><img src="https://img.shields.io/badge/Play_Paper_%F0%9F%93%84-7DD3FC?style=for-the-badge" alt="Play Paper" /></a>
+<a href="https://courses.cognitiveclass.ai/certificates/344027f11824425681ca98d5872f6643"><img src="https://img.shields.io/badge/Cognitive%20Class-Python%20101-D8B4FE?style=for-the-badge&labelColor=161726" alt="Cognitive Class Python 101" /></a>
 &nbsp;&nbsp;
-<a href="https://github.com/Krishna-Ghodake/Krishna-Ghodake/issues/new?title=RPS%7CSCISSORS&body=Click+Submit+to+play+SCISSORS!"><img src="https://img.shields.io/badge/Play_Scissors_%E2%9C%82%EF%B8%8F-D8B4FE?style=for-the-badge" alt="Play Scissors" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/Krishna-Ghodake/Krishna-Ghodake/issues/new?title=GUESTBOOK%7CSAY+HI&body=Write+a+short+note+here+and+click+Submit!"><img src="https://img.shields.io/badge/Sign_Guestbook_%E2%9C%8D%EF%B8%8F-FDE68A?style=for-the-badge" alt="Sign Guestbook" /></a>
+<a href="https://freecodecamp.org/certification/fcc-93ca00d8-9596-4a4c-8df7-a228f6e8dbfb/responsive-web-design"><img src="https://img.shields.io/badge/freeCodeCamp-Responsive%20Web-FFAA8A?style=for-the-badge&labelColor=161726" alt="freeCodeCamp Responsive Web Design" /></a>
 
 <br /><br />
 
-<table width="92%">
-  <tr>
-    <td width="52%" valign="top">
+<a href="https://www.guvi.in/certificate?id=870KI6Y867BIJvR013"><img src="https://img.shields.io/badge/HCL%20GUVI-Google%20AI%20Studio-FDE68A?style=for-the-badge&labelColor=161726" alt="HCL GUVI Google AI Studio" /></a>
+&nbsp;&nbsp;
+<a href="https://credentials.corizo.in/credential/a641323c-9d2a-4e06-8caa-3179b23cdf15"><img src="https://img.shields.io/badge/Corizo-DS%20Training%20%26%20Capstone-7DD3FC?style=for-the-badge&labelColor=161726" alt="Corizo Data Science Training" /></a>
+&nbsp;&nbsp;
+<a href="https://credentials.corizo.in/credential/11dfcb59-9d88-4e87-9406-45ace6304138?view=recipient"><img src="https://img.shields.io/badge/Corizo-DS%20Internship-D8B4FE?style=for-the-badge&labelColor=161726" alt="Corizo Data Science Internship" /></a>
 
-**Rock–Paper–Scissors Scoreboard**
+<br /><br />
 
-<!-- RPS_BOARD:START -->
-| Player | Move | Bot | Result |
-| :--- | :---: | :---: | :---: |
-| *First challenger awaits* | — | — | Play above |
-<!-- RPS_BOARD:END -->
+<a href="https://krishna-g-portfolio.vercel.app/jewellery-management-system-paper.pdf"><sub>ICAC–2024 Paper PDF ↗</sub></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://krishna-g-portfolio.vercel.app/"><sub>+ Power BI · AVR×IoT · Cybersisterhood on portfolio ↗</sub></a>
 
-    </td>
-    <td width="48%" valign="top">
+</div>
 
-**Visitor Guestbook**
+<br /><br />
 
-<!-- GUESTBOOK:START -->
-| Visitor | Note |
-| :--- | :--- |
-| *First slot open* | Say hi above! |
-<!-- GUESTBOOK:END -->
+<div align="center">
+  <img src="./assets/dusk-divider.svg" width="100%" alt="" />
+</div>
 
-    </td>
-  </tr>
-</table>
+<br />
+
+<!-- 6. GITHUB STATS & LANGUAGES (Custom Auto-Updating Prism Dusk Card at Bottom) -->
+<div align="center">
+
+### GitHub Stats &amp; Languages
+
+<br />
+
+<img src="./assets/prism-stats.svg" width="100%" alt="Auto-Updating Prism Dusk GitHub Telemetry" />
 
 </div>
 
@@ -242,9 +240,5 @@
 <div align="center">
 
 <img src="./assets/footer-dusk.svg" width="100%" alt="Let's build something bright together — Krishna Ghodake" />
-
-<br /><br />
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&bg_color=161726&title_color=7DD3FC&text_color=FFFFFF&icon_color=FFAA8A&hide_border=true" width="76%" alt="Quote" />
 
 </div>

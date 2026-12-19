@@ -1,0 +1,46 @@
+name: Update Prism Stats Card
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/prism-stats.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Prism Dusk stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          OUT_PATH: assets/prism-stats.svg
+        run: python3 .github/scripts/generate_prism_stats.py
+
+      - name: Commit updated stats card
+        run: |
+          if git diff --quiet assets/prism-stats.svg; then
+            echo "No stats change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/prism-stats.svg
+          git commit -m "chore: update prism stats card [skip ci]"
+          git push

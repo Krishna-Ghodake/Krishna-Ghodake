@@ -70,8 +70,7 @@
     <!-- Header bar -->
     <circle cx="34" cy="28" r="4" fill="#7DD3FC" class="tw"/>
     <text x="48" y="32" class="mono" font-size="12" font-weight="700" letter-spacing="2.2" fill="#F4F6FB">PRISM ARCADE</text>
-    <text x="1150" y="32" text-anchor="end" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#FDE68A">PICK A MOVE BELOW TO PLAY</text>
-    <path d="M 1160 22 L 1160 32 M 1155.5 28 L 1160 32.5 L 1164.5 28" stroke="#FDE68A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1162" y="32" text-anchor="end" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#FDE68A">PRISM BREAKOUT  ·  LIVE LOOP</text>
 
     <!-- Left subtle equalizer cluster (subtle disco pulse!) -->
     <g transform="translate(46, 118)">

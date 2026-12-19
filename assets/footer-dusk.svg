@@ -144,7 +144,7 @@
     </g>
 
     <!-- Crisp sign-off line -->
-    <text x="600" y="168" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#DDE2EE">KRISHNA GHODAKE  ·  NASHIK, INDIA  ·  FULL-STACK &amp; APPLIED AI</text>
+    <text x="600" y="168" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#DDE2EE">KRISHNA GHODAKE  ·  NASHIK, INDIA  ·  FULL-STACK DEVELOPER</text>
 
     <!-- Top & bottom prism bars + rim stroke -->
     <rect x="0" y="0" width="1200" height="2.5" fill="url(#fRim)" fill-opacity="0.65"/>
