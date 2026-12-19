@@ -25,23 +25,21 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PY'
-          import os, re, subprocess, datetime
+          import os, re, subprocess
 
           raw_user = os.environ["AUTHOR_LOGIN"]
           issue_num = os.environ["ISSUE_NUMBER"]
           if not re.fullmatch(r"[A-Za-z0-9-]+", raw_user):
               raise SystemExit("Invalid username")
 
-          # Extract message from title after "GUESTBOOK|" or fallback to first line of body
           title_msg = os.environ["ISSUE_TITLE"].split("|", 1)[1].strip() if "|" in os.environ["ISSUE_TITLE"] else ""
           body_msg = (os.environ.get("ISSUE_BODY") or "").strip().splitlines()
           raw_msg = title_msg if title_msg and title_msg.upper() != "SAY HI" else (body_msg[0] if body_msg else "Stopped by!")
 
-          # Strictly sanitize markdown/HTML chars & bound length
           clean_msg = re.sub(r"[<>|`*\[\]\\]", "", raw_msg)
-          clean_msg = re.sub(r"\s+", " ", clean_msg).strip()[:80]
+          clean_msg = re.sub(r"\s+", " ", clean_msg).strip()[:64]
           if not clean_msg:
-              clean_msg = "Dropped a star and said hi!"
+              clean_msg = "Dropped by and said hi!"
 
           readme_path = "README.md"
           with open(readme_path, "r", encoding="utf-8") as f:
@@ -50,17 +48,16 @@ jobs:
           start_tag = "<!-- GUESTBOOK:START -->"
           end_tag = "<!-- GUESTBOOK:END -->"
           if start_tag in content and end_tag in content:
-              date_str = datetime.datetime.utcnow().strftime("%Y-%m-%d")
-              new_row = f"| @{raw_user} | {clean_msg} | {date_str} |"
+              new_row = f"| @{raw_user} | {clean_msg} |"
               before, rest = content.split(start_tag, 1)
               middle, after = rest.split(end_tag, 1)
 
               rows = [ln for ln in middle.strip().splitlines() if ln.startswith("| @")]
-              rows = [new_row] + rows[:9]  # Keep latest 10 entries
+              rows = [new_row] + rows[:4]
 
               table = "\n".join([
-                  "| Visitor | Note | Date |",
-                  "| :--- | :--- | :---: |",
+                  "| Visitor | Note |",
+                  "| :--- | :--- |",
                   *rows
               ])
               updated = f"{before}{start_tag}\n{table}\n{end_tag}{after}"

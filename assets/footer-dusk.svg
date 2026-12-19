@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141626"/>
+      <stop offset="50%" stop-color="#1B1B30"/>
+      <stop offset="100%" stop-color="#251930"/>
+    </linearGradient>
+    <linearGradient id="fRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="33%" stop-color="#D8B4FE"/>
+      <stop offset="66%" stop-color="#FFAA8A"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="fWaveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7DD3FC" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D8B4FE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFAA8A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="fGlowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#7DD3FC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#141626" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fGlowR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFAA8A" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#D8B4FE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#251930" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fDots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="0.9" fill="#FFFFFF" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="fc"><rect width="1200" height="192" rx="22"/></clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      .tw1 { animation: tw 2.4s ease-in-out infinite; }
+      .tw2 { animation: tw 3.1s ease-in-out 0.9s infinite; }
+      .pulse { animation: pls 2s ease-in-out infinite; }
+      @keyframes tw { 0%,100%{opacity:1;} 50%{opacity:0.25;} }
+      @keyframes pls { 0%,100%{opacity:1; transform:scale(1);} 50%{opacity:0.55; transform:scale(1.18);} }
+      .pulse { transform-origin: center; transform-box: fill-box; }
+
+      .orbL { animation: drL 10s ease-in-out infinite; }
+      .orbR { animation: drR 12s ease-in-out infinite; }
+      @keyframes drL { 0%,100%{transform:translate(0,0);} 50%{transform:translate(28px,-16px);} }
+      @keyframes drR { 0%,100%{transform:translate(0,0);} 50%{transform:translate(-26px,-14px);} }
+
+      .sheen { animation: pass 8s ease-in-out infinite; }
+      @keyframes pass {
+        0% { transform: translateX(-360px) skewX(-18deg); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1320px) skewX(-18deg); opacity: 0; }
+      }
+
+      .ringL { animation: spn 24s linear infinite; transform-origin: 120px 96px; }
+      .ringR { animation: spnR 20s linear infinite; transform-origin: 1080px 96px; }
+      @keyframes spn { to { transform: rotate(360deg); } }
+      @keyframes spnR { to { transform: rotate(-360deg); } }
+
+      .eq1 { animation: eq 1.15s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+      .eq2 { animation: eq 0.95s ease-in-out 0.25s infinite; transform-origin: bottom; transform-box: fill-box; }
+      .eq3 { animation: eq 1.35s ease-in-out 0.45s infinite; transform-origin: bottom; transform-box: fill-box; }
+      .eq4 { animation: eq 1.05s ease-in-out 0.65s infinite; transform-origin: bottom; transform-box: fill-box; }
+      @keyframes eq { 0%,100%{transform:scaleY(0.35);} 50%{transform:scaleY(1);} }
+
+      .waveShift { animation: ws 6s ease-in-out infinite; }
+      @keyframes ws { 0%,100%{transform:translateX(-18px);} 50%{transform:translateX(18px);} }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="192" fill="url(#fBg)"/>
+    <rect width="1200" height="192" fill="url(#fDots)"/>
+
+    <!-- Ambient prism bokeh -->
+    <circle cx="190" cy="110" r="220" fill="url(#fGlowL)" class="orbL"/>
+    <circle cx="1010" cy="100" r="220" fill="url(#fGlowR)" class="orbR"/>
+
+    <!-- Subtle flowing horizon wave -->
+    <g class="waveShift">
+      <path d="M -40 148 Q 160 118 360 144 T 760 142 T 1240 146" stroke="url(#fWaveA)" stroke-width="1.6" fill="none"/>
+      <path d="M -40 158 Q 200 176 420 154 T 840 156 T 1240 152" stroke="url(#fWaveA)" stroke-width="1.1" fill="none" stroke-opacity="0.6"/>
+    </g>
+
+    <!-- Diagonal glass sheen -->
+    <rect x="0" y="0" width="200" height="192" fill="url(#fSheen)" class="sheen"/>
+
+    <!-- Flanking micro prism rings + equalizers -->
+    <circle cx="120" cy="96" r="54" stroke="url(#fRim)" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="14 8 3 8" class="ringL"/>
+    <circle cx="120" cy="96" r="32" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 8"/>
+    <g transform="translate(97, 81)">
+      <rect x="0"  y="0" width="5" height="30" rx="2.5" fill="#7DD3FC" class="eq1"/>
+      <rect x="11" y="0" width="5" height="30" rx="2.5" fill="#D8B4FE" class="eq2"/>
+      <rect x="22" y="0" width="5" height="30" rx="2.5" fill="#FFAA8A" class="eq3"/>
+      <rect x="33" y="0" width="5" height="30" rx="2.5" fill="#FDE68A" class="eq4"/>
+      <rect x="44" y="0" width="5" height="30" rx="2.5" fill="#7DD3FC" class="eq2"/>
+    </g>
+
+    <circle cx="1080" cy="96" r="54" stroke="url(#fRim)" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="14 8 3 8" class="ringR"/>
+    <circle cx="1080" cy="96" r="32" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 8"/>
+    <g transform="translate(1057, 81)">
+      <rect x="0"  y="0" width="5" height="30" rx="2.5" fill="#FDE68A" class="eq3"/>
+      <rect x="11" y="0" width="5" height="30" rx="2.5" fill="#FFAA8A" class="eq1"/>
+      <rect x="22" y="0" width="5" height="30" rx="2.5" fill="#D8B4FE" class="eq4"/>
+      <rect x="33" y="0" width="5" height="30" rx="2.5" fill="#7DD3FC" class="eq2"/>
+      <rect x="44" y="0" width="5" height="30" rx="2.5" fill="#D8B4FE" class="eq1"/>
+    </g>
+
+    <!-- 4-point star sparkles -->
+    <path d="M 248 44 Q 248 53 257 53 Q 248 53 248 62 Q 248 53 239 53 Q 248 53 248 44 Z" fill="#FDE68A" class="tw1"/>
+    <path d="M 952 42 Q 952 51 961 51 Q 952 51 952 60 Q 952 51 943 51 Q 952 51 952 42 Z" fill="#7DD3FC" class="tw2"/>
+    <circle cx="292" cy="144" r="2.2" fill="#D8B4FE" class="tw2"/>
+    <circle cx="910" cy="142" r="2.2" fill="#FFAA8A" class="tw1"/>
+
+    <!-- Center status pill -->
+    <g transform="translate(422, 26)">
+      <rect width="356" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="url(#fRim)" stroke-opacity="0.40" stroke-width="1"/>
+      <circle cx="18" cy="12" r="4" fill="#7DD3FC" class="pulse"/>
+      <text x="184" y="16" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" letter-spacing="1.6" fill="#E0F4FF">AVAILABLE FOR SWE ROLES &amp; FREELANCE</text>
+    </g>
+
+    <!-- Main headline -->
+    <text x="600" y="92" text-anchor="middle" class="sans" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#FFFFFF">Let's build something bright together.</text>
+
+    <!-- Compact info telemetry chips -->
+    <g transform="translate(308, 112)">
+      <rect x="0"   y="0" width="176" height="26" rx="13" fill="#FFAA8A" fill-opacity="0.14" stroke="#FFAA8A" stroke-opacity="0.45"/>
+      <text x="88"  y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#FFE7DC">5+ LIVE DEPLOYS</text>
+
+      <rect x="190" y="0" width="204" height="26" rx="13" fill="#D8B4FE" fill-opacity="0.14" stroke="#D8B4FE" stroke-opacity="0.45"/>
+      <text x="292" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#F2E7FF">10 VERIFIED CERTS</text>
+
+      <rect x="408" y="0" width="176" height="26" rx="13" fill="#FDE68A" fill-opacity="0.13" stroke="#FDE68A" stroke-opacity="0.45"/>
+      <text x="496" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#FFF6CF">IST (GMT+5:30)</text>
+    </g>
+
+    <!-- Crisp sign-off line -->
+    <text x="600" y="168" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#DDE2EE">KRISHNA GHODAKE  ·  NASHIK, INDIA  ·  FULL-STACK &amp; APPLIED AI</text>
+
+    <!-- Top & bottom prism bars + rim stroke -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#fRim)" fill-opacity="0.65"/>
+    <rect x="0" y="188.5" width="1200" height="3.5" fill="url(#fRim)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="190.5" rx="21.5" stroke="url(#fRim)" stroke-opacity="0.34" stroke-width="1.4"/>
+  </g>
+</svg>

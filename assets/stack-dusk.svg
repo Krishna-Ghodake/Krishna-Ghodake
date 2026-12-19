@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="1200" height="148" fill="none">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141626"/>
+      <stop offset="50%" stop-color="#1B1B30"/>
+      <stop offset="100%" stop-color="#24192E"/>
+    </linearGradient>
+    <linearGradient id="stRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="33%" stop-color="#D8B4FE"/>
+      <stop offset="66%" stop-color="#FFAA8A"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="stSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="stClip"><rect width="1200" height="148" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sheen { animation: pass 8.5s ease-in-out infinite; }
+      @keyframes pass {
+        0% { transform: translateX(-320px) skewX(-18deg); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1300px) skewX(-18deg); opacity: 0; }
+      }
+      .glow1 { animation: gl 2.8s ease-in-out infinite; }
+      .glow2 { animation: gl 2.8s ease-in-out 0.7s infinite; }
+      .glow3 { animation: gl 2.8s ease-in-out 1.4s infinite; }
+      .glow4 { animation: gl 2.8s ease-in-out 2.1s infinite; }
+      @keyframes gl { 0%,100%{opacity:1;} 50%{opacity:0.42;} }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stClip)">
+    <rect width="1200" height="148" fill="url(#stBg)"/>
+    <rect width="1200" height="148" fill="url(#stDots)"/>
+    <rect x="0" y="0" width="180" height="148" fill="url(#stSheen)" class="sheen"/>
+
+    <!-- Card 1: Frontend & Mobile (Sky) -->
+    <rect x="20" y="20" width="276" height="108" rx="14" fill="#7DD3FC" fill-opacity="0.08" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1.1"/>
+    <rect x="38" y="34" width="44" height="3.5" rx="1.75" fill="#7DD3FC" class="glow1"/>
+    <text x="38" y="57" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7DD3FC">FRONTEND &amp; MOBILE</text>
+    <text x="38" y="83" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">React 19 · Next.js · TypeScript</text>
+    <text x="38" y="106" class="mono" font-size="10.5" fill="#DDE2EE">React Native · Expo SDK 57 · Vite</text>
+
+    <!-- Card 2: Backend & Real-Time (Orchid) -->
+    <rect x="314" y="20" width="276" height="108" rx="14" fill="#D8B4FE" fill-opacity="0.08" stroke="#D8B4FE" stroke-opacity="0.38" stroke-width="1.1"/>
+    <rect x="332" y="34" width="44" height="3.5" rx="1.75" fill="#D8B4FE" class="glow2"/>
+    <text x="332" y="57" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#D8B4FE">BACKEND &amp; REAL-TIME</text>
+    <text x="332" y="83" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">Node.js · Express · REST APIs</text>
+    <text x="332" y="106" class="mono" font-size="10.5" fill="#DDE2EE">Socket.io · Deno Edge Functions</text>
+
+    <!-- Card 3: Databases & Cloud (Peach) -->
+    <rect x="608" y="20" width="276" height="108" rx="14" fill="#FFAA8A" fill-opacity="0.08" stroke="#FFAA8A" stroke-opacity="0.38" stroke-width="1.1"/>
+    <rect x="626" y="34" width="44" height="3.5" rx="1.75" fill="#FFAA8A" class="glow3"/>
+    <text x="626" y="57" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FFAA8A">DATA &amp; INFRA</text>
+    <text x="626" y="83" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">PostgreSQL · MySQL · SQLite</text>
+    <text x="626" y="106" class="mono" font-size="10.5" fill="#DDE2EE">MongoDB · Supabase · Docker</text>
+
+    <!-- Card 4: Applied AI & Data (Champagne) -->
+    <rect x="902" y="20" width="278" height="108" rx="14" fill="#FDE68A" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.38" stroke-width="1.1"/>
+    <rect x="920" y="34" width="44" height="3.5" rx="1.75" fill="#FDE68A" class="glow4"/>
+    <text x="920" y="57" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FDE68A">APPLIED AI &amp; DATA</text>
+    <text x="920" y="83" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">Gemini 2.5 Flash · Python ML</text>
+    <text x="920" y="106" class="mono" font-size="10.5" fill="#DDE2EE">NumPy · Pandas · Power BI</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="146.5" rx="19.5" stroke="url(#stRim)" stroke-opacity="0.32" stroke-width="1.3"/>
+  </g>
+</svg>

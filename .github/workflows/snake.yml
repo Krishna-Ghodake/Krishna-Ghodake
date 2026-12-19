@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate Obsidian x Crimson x Beach White Snake SVGs
+      - name: Generate Prism Dusk Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#CE0304&color_dots=#ECEAE3,#F3C5C5,#E36B6B,#CE0304,#060405
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#CE0304&color_dots=#110D0E,#3E0A0B,#7A0708,#CE0304,#F6F5F0
+            dist/github-contribution-grid-snake.svg?color_snake=#6D5AE6&color_dots=#ECEEF6,#D7EAFE,#E9D5FF,#FFD8C4,#1B1B30
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFAA8A&color_dots=#1D1F33,#4C3D7A,#7DD3FC,#D8B4FE,#FDE68A
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

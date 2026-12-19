@@ -24,7 +24,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PY'
-          import os, re, random, subprocess, datetime
+          import os, re, random, subprocess
 
           title = os.environ["ISSUE_TITLE"].strip().upper()
           raw_user = os.environ["PLAYER_LOGIN"]
@@ -58,24 +58,23 @@ jobs:
           start_tag = "<!-- RPS_BOARD:START -->"
           end_tag = "<!-- RPS_BOARD:END -->"
           if start_tag in content and end_tag in content:
-              date_str = datetime.datetime.utcnow().strftime("%Y-%m-%d")
-              new_row = f"| @{raw_user} | {emoji[player_move]} {player_move} | {emoji[bot_move]} {bot_move} | **{result}** | {date_str} |"
+              new_row = f"| @{raw_user} | {emoji[player_move]} | {emoji[bot_move]} | **{result}** |"
               before, rest = content.split(start_tag, 1)
               middle, after = rest.split(end_tag, 1)
 
               rows = [ln for ln in middle.strip().splitlines() if ln.startswith("| @")]
-              rows = [new_row] + rows[:4]  # Keep latest 5 matches
+              rows = [new_row] + rows[:4]
 
               board = "\n".join([
-                  "| Player | Move | Bot | Result | Date |",
-                  "| :--- | :---: | :---: | :---: | :---: |",
+                  "| Player | Move | Bot | Result |",
+                  "| :--- | :---: | :---: | :---: |",
                   *rows
               ])
               updated = f"{before}{start_tag}\n{board}\n{end_tag}{after}"
               with open(readme_path, "w", encoding="utf-8") as f:
                   f.write(updated)
 
-          reply = f"**{emoji[player_move]} You played `{player_move}` · Bot played `{bot_move}` {emoji[bot_move]} → `{result}`!**\n\nMatch logged to the profile README scoreboard. Thanks for playing!"
+          reply = f"**{emoji[player_move]} You played `{player_move}` · Bot played `{bot_move}` {emoji[bot_move]} → `{result}`!**\n\nLogged to the scoreboard. Thanks for playing!"
           subprocess.run(["gh", "issue", "comment", issue_num, "--body", reply], check=False)
           subprocess.run(["gh", "issue", "close", issue_num], check=False)
           PY
